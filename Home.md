@@ -1,4 +1,4 @@
-Welcome to the Brackets CSS Injector wiki!
+Brackets CSS Injector
 ==========================================
 
 Here you can find information about how to customize your Brackets IDE.
