@@ -17,7 +17,7 @@ Where you can get selectors to hack Brackets IDE visual style?
 -------------------------------------------------------------
 
 * You can research them yourself with help of Chrome Developer Tools (`F12` hotkey)
-* You can look at cheat sheet at this wiki
+* You can look at [cheatsheet](https://github.com/dnbard/brackets-custom-css/wiki/Cheatsheet) at this wiki
 
 How can you contribute to that project?
 ---------------------------------------
