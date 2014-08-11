@@ -1,6 +1,21 @@
-General
--------
+## General
 
 * `.main-view` - main view, contain everything
 * `#sidebar` - sidebar, contain file tree structure
 * `.content` - editor window
+
+### Sidebar
+
+* `#working-set-header`  
+
+![working-set-header](http://content.screencast.com/users/dnbard/folders/Jing/media/aed45f13-e7a2-49f0-992d-3517797a462b/2014-08-11_2204.png)
+* `#working-set-option-btn` - 'gear' button in `working-set-header`
+* `#open-files-container`  
+
+![open-files-container](http://content.screencast.com/users/dnbard/folders/Jing/media/0c23b870-7e6b-4f5a-a452-86d23bf02347/2014-08-11_2207.png)
+* `#open-files-container ul > li > a` - individual file object in `#open-files-container`
+* `#project-files-header`  
+![project-files-header](http://content.screencast.com/users/dnbard/folders/Jing/media/00286a7a-1072-4fd8-adf5-066ac8004965/2014-08-11_2212.png)
+* `#project-files-container`  
+![project-files-container](http://content.screencast.com/users/dnbard/folders/Jing/media/54ee847c-ad9f-4ba8-8a2e-0bb8b797cb66/2014-08-11_2213.png)
+* `#project-files-container > .sidebar-selection` - selected file style
