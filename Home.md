@@ -21,4 +21,4 @@ Where you can get selectors to hack Brackets IDE visual style?
 
 How can you contribute to that project?
 ---------------------------------------
-I'm very busy programmer :) and this project is developing as free and open-source software. And only when I'm interested in it. So if you like it please *star* it and *contribute* to it to keep my motivation high!
+This project is developing as free and open-source software. And only when I'm interested in it. So if you like this project please *star* it and *contribute* to it (or this wiki) to keep my motivation high!
