@@ -21,3 +21,26 @@
 
 ![project-files-container](http://content.screencast.com/users/dnbard/folders/Jing/media/54ee847c-ad9f-4ba8-8a2e-0bb8b797cb66/2014-08-11_2213.png)
 * `#project-files-container > .sidebar-selection` - selected file style
+
+### Color Scheme
+
+* `.cm-meta`
+* `.cm-comment`
+* `.cm-atom`
+* `.cm-number`
+* `.cm-property`
+* `.cm-attribute`
+* `.cm-keyword`
+* `.cm-string`
+* `.cm-string.cm-property`
+* `.cm-variable`
+* `.cm-variable-2`
+* `.cm-variable-3`
+* `.cm-qualifier`
+* `.cm-def`
+* `.cm-bracket`
+* `.cm-operator`
+* `.cm-tag`
+* `.cm-link`
+* `.cm-error`
+* `.cm-builtin`
