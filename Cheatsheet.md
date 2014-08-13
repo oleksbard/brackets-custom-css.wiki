@@ -44,3 +44,27 @@
 * `.cm-link`
 * `.cm-error`
 * `.cm-builtin`
+
+### User Interface
+* `.CodeMirror`
+* `.CodeMirror .CodeMirror-scroll`
+* `#not-editor`
+* `#image-holder`
+* `#status-bar`
+* `#status-bar #status-info`
+* `#status-bar #status-indicators`
+* `#status-bar #status-overwrite`
+* `.CodeMirror`
+* `div.CodeMirror-selected`
+* `.CodeMirror-gutters`
+* `.CodeMirror-guttermarker`
+* `.CodeMirror-guttermarker-subtle`
+* `.CodeMirror-linenumber`
+* `.CodeMirror-cursor`
+* `.CodeMirror-activeline-background`
+* `.CodeMirror-focused .CodeMirror-activeline .CodeMirror-gutter-elt`
+* `.CodeMirror-focused .CodeMirror-activeline .CodeMirror-gutter-elt`
+* `.CodeMirror-focused .CodeMirror-activeline .inline-widget .CodeMirror-gutter-elt`
+* `.CodeMirror-matchingbracket`
+* `.CodeMirror-nonmatchingbracket`
+* `.CodeMirror-matchingtag`
