@@ -2,13 +2,20 @@
 
 * `.main-view` - main view, contain everything
 * `#sidebar` - sidebar, contain file tree structure
-* `.content` - editor window
+* `.content` - editor window (note - if you hide it, you can't undo it from within Brackets)
 
 ### Sidebar
 
-* `#working-set-header`  
+* `#working-set-list-container` - entire Working Files element, with open files 
+
+![working-set-list-container](http://content.screencast.com/users/dnbard/folders/Jing/media/aed45f13-e7a2-49f0-992d-3517797a462b/2014-08-11_2204.png)
+
+![open-files-container](http://content.screencast.com/users/dnbard/folders/Jing/media/0c23b870-7e6b-4f5a-a452-86d23bf02347/2014-08-11_2207.png)
+
+* `#working-set-header` - 'Working Files' header only  
 
 ![working-set-header](http://content.screencast.com/users/dnbard/folders/Jing/media/aed45f13-e7a2-49f0-992d-3517797a462b/2014-08-11_2204.png)
+
 * `#working-set-option-btn` - 'gear' button in `working-set-header`
 * `#open-files-container`  
 
